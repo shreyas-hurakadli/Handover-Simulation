@@ -1,0 +1,33 @@
+\chapter{IMPLEMENTATION}
+
+\paragraph\ 
+Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum. \cite{topk}
+
+
+\section {Proposed Methodology (Explain the methodology with diagrams/
+Algorithms/flowchart explanation)}
+
+
+\section {Description of Modules (Briefly describe  important modules
+Modules descriptions
+Module Name :  module( )
+Input :
+Output :
+ Describe Code/ Pseudocode/ flowchart
+}
+
+\begin{algorithm}
+\caption{Generating Story Index} \label{story}
+\begin{algorithmic}[1]
+\Require Stories represented as s.
+\Ensure R min-heap of size k $(R_{s1}, R_{s2}, R_{s3},...,R_{sn})$ for all stories.
+\State Let $L_1, L_2, L_3, ..., L{|t|}$ be the posting list of tweets in time t.
+\For {all Stories s $\in \bigcup L_i$} 
+\State Attempt inserting (s,CS(s,u)) into $R_s$
+\EndFor \\
+\Return $(R_{s1}, R_{s2}, R_{s3},...,R_{sn})$
+\end{algorithmic}
+\end{algorithm}
+
+
+%Include appropriate sections applicable to your project.

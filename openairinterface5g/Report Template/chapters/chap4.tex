@@ -1,0 +1,37 @@
+\chapter{SYSTEM DESIGN}
+
+\paragraph\
+This chapter gives a brief description about implementation details of the system by describing each component with its code skeleton in terms of algorithm.
+
+\section {Architecture of the system (explanation)}
+Algorithm \ref{tweet} shows the implementation details for generating tweets/trends index in terms of R min-heap of size k.
+
+\begin{algorithm}
+\caption{Generating Tweets/Trends Index} \label{tweet}
+\begin{algorithmic}[1]
+\Require Twitter trends \texttt{\#}tag
+\Ensure R min-heap of size k $(R_{T1}, R_{T2}, R_{T3},...,R_{Tn})$ for all tweets.
+\State Let $L_1, L_2, L_3, ..., L{|t|}$ be the posting list of tweets in time t.
+\For {every $\texttt{\#}tag T \in \bigcup L_i$} 
+\State Attempt inserting (\texttt{\#}tag,CS(s,t)) into $R_T$
+\EndFor \\
+\Return $(R_{T1}, R_{T2}, R_{T3},...,R_{Tn})$
+\end{algorithmic}
+\end{algorithm}
+
+% put intermediate results if any after each modules, use the script of including the figure and give the interpretation of results.
+
+\section {Class Diagram (with brief explanation)}
+Algorithm \ref{story} shows the implementation details for generating story index in terms of R min-heap of size k.
+
+
+\section {Sequence diagram (if applicable with brief explanation)}
+
+
+\section {ER diagram  and schema (if applicable) (if applicable with brief explanation)}
+.
+
+\section {State transition diagram(if applicable)}
+
+
+\section {Data Set Description(if applicable)}
